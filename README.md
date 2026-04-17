@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🤖 ML Made Easy
 
 A **beautiful, dark, and sexy** no-code machine learning platform that empowers users of all skill levels to complete end-to-end ML workflows without writing code.
@@ -233,3 +234,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 [⭐ Star this repo](https://github.com/yourusername/ML_Made_Easy) | [🐛 Report Bug](https://github.com/yourusername/ML_Made_Easy/issues) | [💡 Request Feature](https://github.com/yourusername/ML_Made_Easy/issues)
 
 </div>
+=======
+
