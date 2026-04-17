@@ -1,0 +1,16 @@
+streamlit
+flask
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+plotly
+xgboost
+shap
+lime
+openpyxl
+requests
+joblib
+flask-cors
+pytest
